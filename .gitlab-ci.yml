@@ -4,3 +4,7 @@ deploy_job:
     stage: deploy
     script:
         - ./script.sh >> output.out
+    artifacts:
+        paths: 
+            - output.out
+        expire_in: 30 days
