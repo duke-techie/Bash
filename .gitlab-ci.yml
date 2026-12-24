@@ -3,4 +3,4 @@ stages:
 deploy_job:
     stage: deploy
     script:
-        - ./script.sh
+        - ./script.sh >> output.out
