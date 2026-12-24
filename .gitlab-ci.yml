@@ -1,6 +1,0 @@
-stages:
-    - deploy
-deploy_job:
-    stage: deploy
-    script:
-        - ./script.sh
